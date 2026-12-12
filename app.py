@@ -296,3 +296,16 @@ st.markdown(
 """,
     unsafe_allow_html=True,
 )
+import streamlit.components.v1 as components
+
+components.html("""
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+  createChat({
+    webhookUrl: 'https://devipriyanka123.app.n8n.cloud/webhook/fc8197db-3418-4a05-b75a-42549c5e8c21/chat',
+    mode: 'window',
+    initialMessages: ['హాయ్! నేను Priyanka AI Labs అసిస్టెంట్‌ని 😊']
+  });
+</script>
+""", height=650)
